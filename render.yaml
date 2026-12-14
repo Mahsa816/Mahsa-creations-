@@ -1,0 +1,6 @@
+services:
+- type: web
+name: mahsa-creations
+runtime: python
+buildcommand: pip install -r requirements.txt
+startcommand: streamlit run app.py --server.port=$port --server.address=0.0.0.0
